@@ -11,7 +11,7 @@ The Xopak System contains 9 Major Planets, 5 Dwarf Planets, and 15 Major Moons, 
 _"A K0.7V class type star that exists, discovered by the KOMAN Space Telescope. Believed to be a lone star once, the planetary discoveries says otherwise. Similar to Kerbol, but not as large, Xopak could be the key to figuring out if we are alone in this universe."_ - Interstellar Compendium
 
 > Attributes of Xopak:
-> * Radius: 65,344,970 meters (X Kerbol Radius)
+> * Radius: 65,344,970 meters (0.250 Kerbol Radius)
 > * Mass:  1.42E+28 Kilograms (0.806 Kerbol Masses)
 > * Surface Gravity: 221.954 m/s^2 (22.633 g)
 > * Rotation Period: 5.87 Kerbin Days (126,799 Seconds)
