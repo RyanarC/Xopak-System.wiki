@@ -18,7 +18,7 @@ _"A K0.7V class type star that exists, discovered by the KOMAN Space Telescope. 
 > * Distance from Kerbol: 4.55 Light Years (43,000,000,000,000 Kilometers)
 > * Atmosphere height: 632,000 meters
 >   * Pressure: 10.1325 kPa (0.1 Atmospheres)
-> * Luminosity: 2025 W/m^2
+> * Luminosity: 2025 W/m^2 (1.489 times Kerbol Irradiance)
 >   * Temperature: 5090 Kelvin (4816.85 Celsius)
 
 # Ukipo
