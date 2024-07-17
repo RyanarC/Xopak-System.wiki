@@ -14,7 +14,7 @@ _"A K0.7V class type star that exists, discovered by the KOMAN Space Telescope. 
 > * Radius: 65,344,970 meters (0.250 Kerbol Radius)
 > * Mass:  1.42E+28 Kilograms (0.806 Kerbol Masses)
 > * Surface Gravity: 221.954 m/s^2 (22.633 g)
-> * Rotation Period: 5.87 Kerbin Days (126,799 Seconds)
+> * Rotation Period: 5.87 Kerbin Days (35.22 Hours)
 > * Distance from Kerbol: 4.55 Light Years (43,000,000,000,000 Kilometers)
 > * Atmosphere height: 632,000 meters
 >   * Pressure: 10.1325 kPa (0.1 Atmospheres)
@@ -30,7 +30,7 @@ _"An extremely close planet in an elliptical orbit closer to its star than we ha
 > * Radius: 168,067 meters (0.280 Kerbin Radius)
 > * Mass:  7.56E+20 Kilograms (0.014 Kerbin Masses)
 > * Surface Gravity: 1.785 m/s^2 (0.182 g)
-> * Rotation Period: 1.69 Kerbin Days (36,538 Seconds)
+> * Rotation Period: 1.69 Kerbin Days (10.15 Hours)
 > * Distance from Xopak: 0.097 Astronomical Units (865,703.407 Kilometers)
 > * Temperature: Unknown
 
@@ -43,7 +43,7 @@ _"An analogue to Eve, Zykdysi isn't as close to Xopak, but it's still pretty hot
 > * Radius: 590,013 meters (0.983 Kerbin Radius)
 > * Mass:  3.06E+22 Kilograms (0.587 Kerbin Masses)
 > * Surface Gravity: 5.864 m/s^2 (0.598 g)
-> * Rotation Period: 7.87 Kerbin Days (170,093 Seconds)
+> * Rotation Period: 7.87 Kerbin Days (47.25 Hours)
 > * Distance from Xopak: 0.544 Astronomical Units (4,847,307.862 Kilometers)
 > * Atmosphere height: 132,000 meters
 >   * Pressure: 590.2181 kPa (5.825 Atmospheres)
@@ -61,7 +61,7 @@ _"The most interesting aspect of the Xopak system. Ever since the KOMAN telescop
 > * Radius: 752,556 meters (1.254 Kerbin Radius)
 > * Mass:  7.29E+22 Kilograms (1.378 Kerbin Masses)
 > * Surface Gravity: 8.591 m/s^2 (0.876 g)
-> * Rotation Period: 3.25 Kerbin Days (70,303 Seconds)
+> * Rotation Period: 3.25 Kerbin Days (19.53 Hours)
 > * Distance from Xopak: 1 Astronomical Unit (8,908,037.017 Kilometers)
 > * Atmosphere height: 85,000 meters
 >   * Pressure: 267.4980 kPa (2.64 Atmospheres)
@@ -82,7 +82,7 @@ _"This planet is what we suspect to call a "rogue moon", as predicted by its orb
 > * Radius: 233,365 meters (0.389 Kerbin Radius)
 > * Mass:  1.49E+21 Kilograms (0.282 Kerbin Masses)
 > * Surface Gravity: 1.824 m/s^2 (0.186 g)
-> * Rotation Period: 10.5 Kerbin Days (226,800 Seconds)
+> * Rotation Period: 10.5 Kerbin Days (63 Hours)
 > * Distance from Xopak: 1.740 Astronomical Units (15,503,986.910 Kilometers)
 > * Atmosphere height: 78000 meters
 >   * Pressure: 25.3312 kPa (0.25 Atmospheres)
