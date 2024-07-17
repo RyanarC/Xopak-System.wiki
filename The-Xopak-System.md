@@ -1,0 +1,127 @@
+The Xopak System contains 9 Major Planets, 5 Dwarf Planets, and 15 Major Moons, along with a very notable comet. This section of the Wiki will detail each planet, along with the simple attributes of each one.
+
+## Notes
+* AU is in Xopakian Au, the distance from Xopak to Zvoka.
+* Moon distance is from Zvoka to Zvokeins.
+* This is a Work in Progress.
+
+# Xopak
+![screenshot_2024-07-13--02-30-19](https://github.com/user-attachments/assets/0955d36e-24da-44b0-b679-a3836b78f8f9)
+
+_"A K0.7V class type star that exists, discovered by the KOMAN Space Telescope. Believed to be a lone star once, the planetary discoveries says otherwise. Similar to Kerbol, but not as large, Xopak could be the key to figuring out if we are alone in this universe."_ - Interstellar Compendium
+
+> Attributes of Xopak:
+> * Radius: 65,344,970 meters (X Kerbol Radius)
+> * Mass:  1.42E+28 Kilograms (0.806 Kerbol Masses)
+> * Surface Gravity: 221.954 m/s^2 (22.633 g)
+> * Rotation Period: 5.87 Kerbin Days (126,799 Seconds)
+> * Distance from Kerbol: 4.55 Light Years (43,000,000,000,000 Kilometers)
+> * Atmosphere height: 632,000 meters
+>   * Pressure: 10.1325 kPa (0.1 Atmospheres)
+> * Luminosity: 2025 W/m^2
+>   * Temperature: 5090 Kelvin (4816.85 Celsius)
+
+# Ukipo
+![screenshot_2024-07-13--02-37-00](https://github.com/user-attachments/assets/34647043-8ecd-437d-9f13-0a790edd794c)
+
+_"An extremely close planet in an elliptical orbit closer to its star than we have seen, this planet is the definition of the Underkraken. Stepping foot here would require great stupidity. Or planning. Just don't taste the lava."_ - Interstellar Compendium
+
+> Attributes of Ukipo:
+> * Radius: 168,067 meters (0.280 Kerbin Radius)
+> * Mass:  7.56E+20 Kilograms (0.014 Kerbin Masses)
+> * Surface Gravity: 1.785 m/s^2 (0.182 g)
+> * Rotation Period: 1.69 Kerbin Days (36,538 Seconds)
+> * Distance from Xopak: 0.097 Astronomical Units (865,703.407 Kilometers)
+> * Temperature: Unknown
+
+# Zykdysi
+![screenshot_2024-07-13--02-38-09](https://github.com/user-attachments/assets/1efc95d1-6d0a-4c62-a564-4d435b75ccf4)
+
+_"An analogue to Eve, Zykdysi isn't as close to Xopak, but it's still pretty hot with its atmosphere being moderately thicker than Kerbin's. It is possible life may evolve here by its high habitability percentage, but with it being a desert planet by observations, it is unlikely."_ - Interstellar Compendium
+
+> Attributes of Zykdysi:
+> * Radius: 590,013 meters (0.983 Kerbin Radius)
+> * Mass:  3.06E+22 Kilograms (0.587 Kerbin Masses)
+> * Surface Gravity: 5.864 m/s^2 (0.598 g)
+> * Rotation Period: 7.87 Kerbin Days (170,093 Seconds)
+> * Distance from Xopak: 0.544 Astronomical Units (4,847,307.862 Kilometers)
+> * Atmosphere height: 132,000 meters
+>   * Pressure: 590.2181 kPa (5.825 Atmospheres)
+> * Temperature (At Lowest Point): 477 Kelvin (203.85 Celsius)
+
+## Zykcita
+- WIP
+
+# Zvoka
+![screenshot_2024-07-13--02-28-15](https://github.com/user-attachments/assets/2c0ff1ae-b38a-4c8f-8627-7cc8be3b77a8)
+
+_"The most interesting aspect of the Xopak system. Ever since the KOMAN telescope discovered Xopak, we have gotten unusual readings and signals from this planet. While looking redder than usual, it is most likely plausible that life may exist here. Proceed with Caution."_ - Interstellar Compendium
+
+> Attributes of Zvoka:
+> * Radius: 752,556 meters (1.254 Kerbin Radius)
+> * Mass:  7.29E+22 Kilograms (1.378 Kerbin Masses)
+> * Surface Gravity: 8.591 m/s^2 (0.876 g)
+> * Rotation Period: 3.25 Kerbin Days (70,303 Seconds)
+> * Distance from Xopak: 1 Astronomical Unit (8,908,037.017 Kilometers)
+> * Atmosphere height: 85,000 meters
+>   * Pressure: 267.4980 kPa (2.64 Atmospheres)
+> * Temperature (At Lowest Point): 298 Kelvin (24.85 Celsius)
+
+## Zvokeins
+* WIP
+
+## Zvokzwei
+* WIP
+
+# Opali
+![screenshot_2024-07-13--02-39-31](https://github.com/user-attachments/assets/08d79374-0169-4e4a-bc2f-e86da140733f)
+
+_"This planet is what we suspect to call a "rogue moon", as predicted by its orbit passing near the Bin-bodies'. Little is known, except that the atmosphere is mostly argon, and is mountainous in terrain."_ - Interstellar Compendium
+
+> Attributes of Opali:
+> * Radius: 233,365 meters (0.389 Kerbin Radius)
+> * Mass:  1.49E+21 Kilograms (0.282 Kerbin Masses)
+> * Surface Gravity: 1.824 m/s^2 (0.186 g)
+> * Rotation Period: 10.5 Kerbin Days (226,800 Seconds)
+> * Distance from Xopak: 1.740 Astronomical Units (15,503,986.910 Kilometers)
+> * Atmosphere height: 78000 meters
+>   * Pressure: 25.3312 kPa (0.25 Atmospheres)
+> * Temperature (At Lowest Point): 259 Kelvin (-14.15 Celsius)
+
+# Binquo-Binzwo System
+
+_"This is the binary system of two planets orbiting a barycenter, which is a rare sight to behold in the Universe."_ - Interstellar Compendium
+
+> *Distance from Xopak: 1.985 Astronomical Units (17,685,696,000 Kilometers)
+
+## Binquo
+![screenshot_2024-07-13--02-41-04](https://github.com/user-attachments/assets/a041a7bb-e0db-4335-9684-a353498932be)
+
+_"The sister planet and smaller of the Bin-bodies. Quo used to have water, yet it froze on the poles and higher elevation. There isn't much to be seen here, except occasional hills and mountains."_ - Interstellar Compendium
+
+> Attributes of Binquo:
+> * Radius: 566,588 meters (0.944 Kerbin Radius)
+> * Mass:  2.72E+22 Kilograms (0.514 Kerbin Masses)
+> * Surface Gravity: 5.658 m/s^2 (0.577 g)
+> * Rotation Period: Tidally Locked to Barycenter, Unknown
+> * Distance from Barycenter: 48,875,503.308 meters (48,875.503 Kilometers)
+> * Atmosphere height: 82,000 meters
+>   * Pressure: 90.1792 kPa (0.89 Atmospheres)
+> * Temperature (At Lowest Point): 252 Kelvin (-21.15 Celsius)
+
+## Binzwo
+![screenshot_2024-07-13--02-41-58](https://github.com/user-attachments/assets/96a1f4ad-d404-4e66-a938-8166fce32c7e)
+
+_"A cold and icy planet, this is the largest of the Bin-bodies, having formerly had an ocean due to a collision, before freezing up. Small landmasses of the slightly active world move very slowly, as they are seen above the ice."_ - Interstellar Compendium
+
+> Attributes of Binzwo:
+> * Radius: 713,486 meters (1.189 Kerbin Radius)
+> * Mass:  4.58E+22 Kilograms (0.866 Kerbin Masses)
+> * Surface Gravity: 6.002 m/s^2 (0.612 g)
+> * Rotation Period: Tidally Locked to Barycenter, Unknown
+> * Distance from Barycenter: 48,875,503.31 meters (48,875.503 Kilometers)
+> * Atmosphere height: 79,000 meters
+>   * Pressure: 281.6835 kPa (2.78 Atmospheres)
+> * Temperature (At Lowest Point): 207 Kelvin (-66.15 Celsius)
+
+# WIP
