@@ -124,4 +124,53 @@ _"A cold and icy planet, this is the largest of the Bin-bodies, having formerly 
 >   * Pressure: 281.6835 kPa (2.78 Atmospheres)
 > * Temperature (At Lowest Point): 207 Kelvin (-66.15 Celsius)
 
-# WIP
+## WIP
+
+## WIP
+
+## Sakagigo
+(wip)
+
+_"A reddish gas giant that sits beyond the Binbino belt, the gaseous body provides equilibrium like Jool does for us. Although we cannot land on it obviously, we can definitely see its moons once we get there."_ - Interstellar Compendium
+
+> Attributes of Sakagigo:
+> * Radius: 3,020,010 meters (5.033 Kerbin Radius) (0.503 Jool Radius)
+> * Mass:  7.86E+23 Kilograms (14.854 Kerbin Masses) (0.19 Jool Masses)
+> * Surface Gravity: 5.757 m/s^2 (0.587 g)
+> * Rotation Period: 13.39 Kerbin Days (80.31 Hours)
+> * Distance from Xopak: 7.440 Astronomical Units (66,272,727.272 Kilometers)
+> * Atmosphere height: 469,000 meters
+>   * Pressure (At "Sea Level"): 10,132.5 kPa (100 Atmospheres)
+> * Temperature (At "Sea Level"): 389 Kelvin (115.85 Celsius)
+
+## Hathigigo
+(wip)
+
+_"This gas giant is similar to Sakagigo, yet a little larger. The rings seen around this planet looks to be fairly new, as there is a remnant of a moon orbiting inside the rings. Otherwise, there isn't much difference."_ - Interstellar Compendium
+
+> Attributes of Hathigigo:
+> * Radius: 3,228,627 meters (5.381 Kerbin Radius) (0.538 Jool Radius)
+> * Mass:  1.27E+24 Kilograms (24.001 Kerbin Masses) (0.30 Jool Masses)
+> * Surface Gravity: 8.130 m/s^2 (0.829 g)
+> * Rotation Period: 0.722 Kerbin Days (4.33 Hours)
+> * Distance from Xopak: 14.594 Astronomical Units (130,000,000.000 Kilometers)
+> * Atmosphere height: 317,000 meters
+>   * Pressure (At "Sea Level"): 10,132.5 kPa (100 Atmospheres)
+> * Temperature (At "Sea Level"): 403 Kelvin (129.85 Celsius)
+
+## Bongigo
+(wip)
+
+_"This blue ice giant is a huge mystery to even the best of our scientists. Spinning in at just 1.3 hours, or barely 1/5 of a Kerbin day, it is the fastest spinning object we have ever encountered. It is also the most massive and largest of the planets in the system. It is visibly oblate, and we are unsure how this affects us traveling to it. It is theorized a collision caused this, although we will need to visit in order to see if this is true."_ - Interstellar Compendium
+
+> Attributes of Bongigo:
+> * Radius: 5,608,543 meters (9.348 Kerbin Radius) (0.935 Jool Radius)
+> * Mass:  1.51E+24 Kilograms (28.536 Kerbin Masses) (0.36 Jool Masses)
+> * Surface Gravity: 3.207 m/s^2 (0.327 g)
+> * Rotation Period: 0.221 Kerbin Days (1.328 Hours)
+> * Distance from Xopak: 29.289 Astronomical Units (260,909,090.909 Kilometers)
+> * Atmosphere height: 482,000 meters
+>   * Pressure (At "Sea Level"): 10,132.5 kPa (100 Atmospheres)
+> * Temperature (At "Sea Level"): 316 Kelvin (42.85 Celsius)
+
+## WIP
