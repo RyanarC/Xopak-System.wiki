@@ -161,7 +161,7 @@ _"This gas giant is similar to Sakagigo, yet a little larger. The rings seen aro
 ## Bongigo
 (wip)
 
-_"This blue ice giant is a huge mystery to even the best of our scientists. Spinning in at just 1.3 hours, or barely 1/5 of a Kerbin day, it is the fastest spinning object we have ever encountered. It is also the most massive and largest of the planets in the system. It is visibly oblate, and we are unsure how this affects us traveling to it. It is theorized a collision caused this, although we will need to visit in order to see if this is true."_ - Interstellar Compendium
+_"This blue ice giant is a huge mystery to even the best of our scientists. Spinning in at just 1.3 hours, or barely 1/5 of a Kerbin day, it is the fastest spinning object we have ever encountered. It is also the most massive and largest of the planets in the system. It is theorized a collision caused this, although we will need to visit in order to see if this is true."_ - Interstellar Compendium
 
 > Attributes of Bongigo:
 > * Radius: 5,608,543 meters (9.348 Kerbin Radius) (0.935 Jool Radius)
