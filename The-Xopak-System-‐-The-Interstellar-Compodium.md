@@ -128,8 +128,8 @@ _"A cold and icy planet, this is the largest of the Bin-bodies, having formerly 
 
 ## WIP
 
-## Sakagigo
-(wip)
+# Sakagigo
+![screenshot_2024-07-23--01-14-27](https://github.com/user-attachments/assets/061c4a24-0556-4a4a-a45d-aab6767a0959)
 
 _"A reddish gas giant that sits beyond the Binbino belt, the gaseous body provides equilibrium like Jool does for us. Although we cannot land on it obviously, we can definitely see its moons once we get there."_ - Interstellar Compendium
 
@@ -143,8 +143,9 @@ _"A reddish gas giant that sits beyond the Binbino belt, the gaseous body provid
 >   * Pressure (At "Sea Level"): 10,132.5 kPa (100 Atmospheres)
 > * Temperature (At "Sea Level"): 389 Kelvin (115.85 Celsius)
 
-## Hathigigo
-(wip)
+# Hathigigo
+![screenshot_2024-07-23--01-16-49](https://github.com/user-attachments/assets/1d1b03a6-995e-4bd6-ab11-58a9ae4551a5)
+
 
 _"This gas giant is similar to Sakagigo, yet a little larger. The rings seen around this planet looks to be fairly new, as there is a remnant of a moon orbiting inside the rings. Otherwise, there isn't much difference."_ - Interstellar Compendium
 
@@ -158,8 +159,8 @@ _"This gas giant is similar to Sakagigo, yet a little larger. The rings seen aro
 >   * Pressure (At "Sea Level"): 10,132.5 kPa (100 Atmospheres)
 > * Temperature (At "Sea Level"): 403 Kelvin (129.85 Celsius)
 
-## Bongigo
-(wip)
+# Bongigo
+![screenshot_2024-07-23--01-21-43](https://github.com/user-attachments/assets/9cdbfd36-b1b5-43f3-b5a9-c84d5bec9bfc)
 
 _"This blue ice giant is a huge mystery to even the best of our scientists. Spinning in at just 1.3 hours, or barely 1/5 of a Kerbin day, it is the fastest spinning object we have ever encountered. It is also the most massive and largest of the planets in the system. It is theorized a collision caused this, although we will need to visit in order to see if this is true."_ - Interstellar Compendium
 
