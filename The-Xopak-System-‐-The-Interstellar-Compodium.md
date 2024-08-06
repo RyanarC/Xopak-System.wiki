@@ -18,7 +18,7 @@ _"A K0.7V class type star that exists, discovered by the KOMAN Space Telescope. 
 > * Distance from Kerbol: 4.55 Light Years (43,000,000,000,000 Kilometers)
 > * Atmosphere height: 632,000 meters
 >   * Pressure: 10.1325 kPa (0.1 Atmospheres)
-> * Luminosity: 2025 W/m^2 (1.489 times Kerbol Irradiance)
+> * Luminosity: 1775 W/m^2 (1.305 times Kerbol Irradiance at 1 Zvoka AU)
 >   * Temperature: 5090 Kelvin (4816.85 Celsius)
 
 # Ukipo
@@ -31,7 +31,7 @@ _"An extremely close planet in an elliptical orbit closer to its star than we ha
 > * Mass:  7.56E+20 Kilograms (0.014 Kerbin Masses)
 > * Surface Gravity: 1.785 m/s^2 (0.182 g)
 > * Rotation Period: 1.69 Kerbin Days (10.15 Hours)
-> * Distance from Xopak: 0.097 Astronomical Units (865,703.407 Kilometers)
+> * Distance from Xopak: 0.090 Astronomical Units (865,703.407 Kilometers)
 > * Temperature: Unknown
 
 # Zykdysi
@@ -44,10 +44,10 @@ _"An analogue to Eve, Zykdysi isn't as close to Xopak, but it's still pretty hot
 > * Mass:  3.06E+22 Kilograms (0.587 Kerbin Masses)
 > * Surface Gravity: 5.864 m/s^2 (0.598 g)
 > * Rotation Period: 7.87 Kerbin Days (47.25 Hours)
-> * Distance from Xopak: 0.544 Astronomical Units (4,847,307.862 Kilometers)
-> * Atmosphere height: 132,000 meters
+> * Distance from Xopak: 0.507 Astronomical Units (4,847,307.862 Kilometers)
+> * Atmosphere height: 139,000 meters
 >   * Pressure: 590.2181 kPa (5.825 Atmospheres)
-> * Temperature (At Lowest Point): 477 Kelvin (203.85 Celsius)
+> * Temperature (At Lowest Point): 501 Kelvin (227.85 Celsius)
 
 ## Zykcita
 - WIP
@@ -62,10 +62,10 @@ _"The most interesting aspect of the Xopak system. Ever since the KOMAN telescop
 > * Mass:  7.29E+22 Kilograms (1.378 Kerbin Masses)
 > * Surface Gravity: 8.591 m/s^2 (0.876 g)
 > * Rotation Period: 3.25 Kerbin Days (19.53 Hours)
-> * Distance from Xopak: 1 Astronomical Unit (8,908,037.017 Kilometers)
-> * Atmosphere height: 85,000 meters
->   * Pressure: 267.4980 kPa (2.64 Atmospheres)
-> * Temperature (At Lowest Point): 298 Kelvin (24.85 Celsius)
+> * Distance from Xopak: 1 Astronomical Unit (9,568,985.485 Kilometers)
+> * Atmosphere height: 81,000 meters
+>   * Pressure: 159.891 kPa (1.578 Atmospheres)
+> * Temperature (At Lowest Point): 291 Kelvin (17.85 Celsius)
 
 ## Zvokeins
 * WIP
@@ -83,16 +83,16 @@ _"This planet is what we suspect to call a "rogue moon", as predicted by its orb
 > * Mass:  1.49E+21 Kilograms (0.282 Kerbin Masses)
 > * Surface Gravity: 1.824 m/s^2 (0.186 g)
 > * Rotation Period: 10.5 Kerbin Days (63 Hours)
-> * Distance from Xopak: 1.740 Astronomical Units (15,503,986.910 Kilometers)
-> * Atmosphere height: 78000 meters
->   * Pressure: 25.3312 kPa (0.25 Atmospheres)
-> * Temperature (At Lowest Point): 259 Kelvin (-14.15 Celsius)
+> * Distance from Xopak: 1.620 Astronomical Units (15,503,986.910 Kilometers)
+> * Atmosphere height: 80,000 meters
+>   * Pressure: 59.478 kPa (0.587 Atmospheres)
+> * Temperature (At Lowest Point): 251 Kelvin (-22.15 Celsius)
 
 # Binquo-Binzwo System
 
 _"This is the binary system of two planets orbiting a barycenter, which is a rare sight to behold in the Universe."_ - Interstellar Compendium
 
-> *Distance from Xopak: 1.985 Astronomical Units (17,685,696,000 Kilometers)
+> *Distance from Xopak: 1.848 Astronomical Units (17,685,696.000 Kilometers)
 
 ## Binquo
 ![screenshot_2024-07-13--02-41-04](https://github.com/user-attachments/assets/a041a7bb-e0db-4335-9684-a353498932be)
@@ -105,9 +105,9 @@ _"The sister planet and smaller of the Bin-bodies. Quo used to have water, yet i
 > * Surface Gravity: 5.658 m/s^2 (0.577 g)
 > * Rotation Period: Tidally Locked to Barycenter, Unknown
 > * Distance from Barycenter: 48,875,503.308 meters (48,875.503 Kilometers)
-> * Atmosphere height: 82,000 meters
+> * Atmosphere height: 77,000 meters
 >   * Pressure: 90.1792 kPa (0.89 Atmospheres)
-> * Temperature (At Lowest Point): 252 Kelvin (-21.15 Celsius)
+> * Temperature (At Lowest Point): 237 Kelvin (-36.15 Celsius)
 
 ## Binzwo
 ![screenshot_2024-07-13--02-41-58](https://github.com/user-attachments/assets/96a1f4ad-d404-4e66-a938-8166fce32c7e)
@@ -120,9 +120,9 @@ _"A cold and icy planet, this is the largest of the Bin-bodies, having formerly 
 > * Surface Gravity: 6.002 m/s^2 (0.612 g)
 > * Rotation Period: Tidally Locked to Barycenter, Unknown
 > * Distance from Barycenter: 48,875,503.31 meters (48,875.503 Kilometers)
-> * Atmosphere height: 79,000 meters
->   * Pressure: 281.6835 kPa (2.78 Atmospheres)
-> * Temperature (At Lowest Point): 207 Kelvin (-66.15 Celsius)
+> * Atmosphere height: 82,000 meters
+>   * Pressure: 302.860 kPa (2.989 Atmospheres)
+> * Temperature (At Lowest Point): 192 Kelvin (-81.15 Celsius)
 
 ## WIP
 
@@ -138,10 +138,10 @@ _"A reddish gas giant that sits beyond the Binbino belt, the gaseous body provid
 > * Mass:  7.86E+23 Kilograms (14.854 Kerbin Masses) (0.19 Jool Masses)
 > * Surface Gravity: 5.757 m/s^2 (0.587 g)
 > * Rotation Period: 13.39 Kerbin Days (80.31 Hours)
-> * Distance from Xopak: 7.440 Astronomical Units (66,272,727.272 Kilometers)
-> * Atmosphere height: 469,000 meters
+> * Distance from Xopak: 6.926 Astronomical Units (66,272,727.272 Kilometers)
+> * Atmosphere height: 464,000 meters
 >   * Pressure (At "Sea Level"): 10,132.5 kPa (100 Atmospheres)
-> * Temperature (At "Sea Level"): 389 Kelvin (115.85 Celsius)
+> * Temperature (At "Sea Level"): 388 Kelvin (115.85 Celsius)
 
 # Hathigigo
 ![screenshot_2024-07-23--01-16-49](https://github.com/user-attachments/assets/1d1b03a6-995e-4bd6-ab11-58a9ae4551a5)
@@ -154,8 +154,8 @@ _"This gas giant is similar to Sakagigo, yet a little larger. The rings seen aro
 > * Mass:  1.27E+24 Kilograms (24.001 Kerbin Masses) (0.30 Jool Masses)
 > * Surface Gravity: 8.130 m/s^2 (0.829 g)
 > * Rotation Period: 0.722 Kerbin Days (4.33 Hours)
-> * Distance from Xopak: 14.594 Astronomical Units (130,000,000.000 Kilometers)
-> * Atmosphere height: 317,000 meters
+> * Distance from Xopak: 13.586 Astronomical Units (130,000,000.000 Kilometers)
+> * Atmosphere height: 318,000 meters
 >   * Pressure (At "Sea Level"): 10,132.5 kPa (100 Atmospheres)
 > * Temperature (At "Sea Level"): 403 Kelvin (129.85 Celsius)
 
@@ -169,9 +169,9 @@ _"This blue ice giant is a huge mystery to even the best of our scientists. Spin
 > * Mass:  1.51E+24 Kilograms (28.536 Kerbin Masses) (0.36 Jool Masses)
 > * Surface Gravity: 3.207 m/s^2 (0.327 g)
 > * Rotation Period: 0.221 Kerbin Days (1.328 Hours)
-> * Distance from Xopak: 29.289 Astronomical Units (260,909,090.909 Kilometers)
-> * Atmosphere height: 482,000 meters
+> * Distance from Xopak: 27.266 Astronomical Units (260,909,090.909 Kilometers)
+> * Atmosphere height: 527,000 meters
 >   * Pressure (At "Sea Level"): 10,132.5 kPa (100 Atmospheres)
-> * Temperature (At "Sea Level"): 316 Kelvin (42.85 Celsius)
+> * Temperature (At "Sea Level"): 323 Kelvin (49.85 Celsius)
 
 ## WIP
