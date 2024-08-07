@@ -19,9 +19,9 @@ _"A K0.7V class type star that exists, discovered by the ROMAN Space Telescope. 
 > * Surface Gravity: 308.747 m/s^2 (31.4834 g)
 > * Rotation Period: 4.40 Earth Days (105.67 Hours)
 > * Distance from our Sun: 50 Light Years (473,036,523,629,002 Kilometers)
-> * Atmosphere height: 1,194,000 meters
+> * Atmosphere height: 1,196,000 meters
 >   * Pressure: 10.1325 kPa (0.1 Atmospheres)
-> * Luminosity: 1371 W/m^2 (1.001 times Sun Irradiance)
+> * Luminosity: 1878 W/m^2 (1.001??? times Sun Irradiance)
 >   * Temperature: 5090 Kelvin (4816.85 Celsius)
 
 # Ukipo
@@ -34,7 +34,7 @@ _"An extremely close planet in an elliptical orbit closer to its star than we ha
 > * Mass:  8.54E+22 Kilograms (0.014 Earth Masses)
 > * Surface Gravity: 2.501 m/s^2 (0.255 g)
 > * Rotation Period: 4.74 Earth Days (113.78 Hours)
-> * Distance from Xopak: 0.097 Astronomical Units (9,522,737.486 Kilometers)
+> * Distance from Xopak: 0.091 Astronomical Units (7,574,904.818 Kilometers)
 > * Temperature: Unknown
 
 # Zykdysi
@@ -47,10 +47,11 @@ _"An analogue to Venus, Zykdysi isn't as close to Xopak, but it's still pretty h
 > * Mass:  3.46E+24 Kilograms (0.579 Earth Masses)
 > * Surface Gravity: 8.189 m/s^2 (0.835 g)
 > * Rotation Period: 7.87 Kerbin Days (47.25 Hours)
-> * Distance from Xopak: 0.544 Astronomical Units (53,320,386.482 Kilometers)
-> * Atmosphere height: 206,000 meters
+> * Distance from Xopak: 0.507 Astronomical Units (42,413,943.793 Kilometers)
+
+> * Atmosphere height: 225,000 meters
 >   * Pressure: 590.2181 kPa (5.825 Atmospheres)
-> * Temperature (At Lowest Point): 477 Kelvin (203.85 Celsius)
+> * Temperature (At Lowest Point): 501 Kelvin (227.85 Celsius)
 
 ## Zykcita
 - WIP
@@ -62,13 +63,14 @@ _"The most interesting aspect of the Xopak system. Ever since the ROMAN telescop
 
 > Attributes of Zvoka:
 > * Radius: 6,773,004 meters (1.062 Earth Radius)
-> * Mass:  8.24E+24 Kilograms (1.378 Kerbin Masses)
+> * Mass:  8.24E+24 Kilograms (1.380 Earth Masses)
 > * Surface Gravity: 12.131 m/s^2 (1.237 g)
 > * Rotation Period: 2.44 Earth Days (58.59 Hours)
-> * Distance from Xopak: 1 Astronomical Unit (97,988,407.187 Kilometers)
-> * Atmosphere height: 113,000 meters
->   * Pressure: 267.4980 kPa (2.64 Atmospheres)
-> * Temperature (At Lowest Point): 298 Kelvin (24.85 Celsius)
+> * Distance from Xopak: 1 Astronomical Unit (83,728,622.993 Kilometers)
+
+> * Atmosphere height: 107,000 meters
+>   * Pressure: 159.891 kPa (1.578 Atmospheres)
+> * Temperature (At Lowest Point): 292 Kelvin (18.85 Celsius)
 
 ## Zvokeins
 * WIP
@@ -86,28 +88,30 @@ _"This planet is what we suspect to call a "rogue moon", as predicted by its orb
 > * Mass:  1.68E+23 Kilograms (0.028 Earth Masses)
 > * Surface Gravity: 2.542 m/s^2 (0.259 g)
 > * Rotation Period: 7.875 Earth Days (189 Hours)
-> * Distance from Xopak: 1.740 Astronomical Units (170,543,856.010 Kilometers)
-> * Atmosphere height: 175,000 meters
->   * Pressure: 25.3312 kPa (0.25 Atmospheres)
-> * Temperature (At Lowest Point): 180 Kelvin (-93.15 Celsius)
+> * Distance from Xopak: 1.620 Astronomical Units (135,659,885.462 Kilometers)
+
+> * Atmosphere height: 127,000 meters
+>   * Pressure: 59.478 kPa (0.587 Atmospheres)
+> * Temperature (At Lowest Point): 259 Kelvin (-14.15 Celsius)
 
 # Binquo-Binzwo System
 
-_"This is the binary system of two planets orbiting a barycenter, which is a rare sight to behold in the Universe."_ - Interstellar Compendium
+_"This is the binary system of two planets orbiting a barycenter, which is a rare sight to behold in the Universe. Besides the one with Pluto and Charon."_ - ICIO
 
-> *Distance from Xopak: 1.985 Astronomical Units (17,685,696,000 Kilometers)
-
+> *Distance from Xopak: 1.848 Astronomical Units (154,749,840.000 Kilometers)
+//work on stuff after this line
 ## Binquo
 ![screenshot_2024-07-13--02-41-04](https://github.com/user-attachments/assets/a041a7bb-e0db-4335-9684-a353498932be)
 
-_"The sister planet and smaller of the Bin-bodies. Quo used to have water, yet it froze on the poles and higher elevation. There isn't much to be seen here, except occasional hills and mountains."_ - Interstellar Compendium
+_"The sister planet and smaller of the Bin-bodies. Quo used to have water, yet it froze on the poles and higher elevation. There isn't much to be seen here, except occasional hills and mountains."_ - ICIO
 
 > Attributes of Binquo:
-> * Radius: 566,588 meters (0.944 Kerbin Radius)
-> * Mass:  2.72E+22 Kilograms (0.514 Kerbin Masses)
-> * Surface Gravity: 5.658 m/s^2 (0.577 g)
+> * Radius: 5,099,292 meters (0.800 Earth Radius)
+> * Mass:  3.07E+24 Kilograms (0.514 Earth Masses)
+> * Surface Gravity: 7.880 m/s^2 (0.803 g)
 > * Rotation Period: Tidally Locked to Barycenter, Unknown
-> * Distance from Barycenter: 48,875,503.308 meters (48,875.503 Kilometers)
+> * Distance from Barycenter: 537,630,536.39 meters (1.399 Lunar Distance (for now))
+
 > * Atmosphere height: 82,000 meters
 >   * Pressure: 90.1792 kPa (0.89 Atmospheres)
 > * Temperature (At Lowest Point): 252 Kelvin (-21.15 Celsius)
@@ -115,14 +119,15 @@ _"The sister planet and smaller of the Bin-bodies. Quo used to have water, yet i
 ## Binzwo
 ![screenshot_2024-07-13--02-41-58](https://github.com/user-attachments/assets/96a1f4ad-d404-4e66-a938-8166fce32c7e)
 
-_"A cold and icy planet, this is the largest of the Bin-bodies, having formerly had an ocean due to a collision, before freezing up. Small landmasses of the slightly active world move very slowly, as they are seen above the ice."_ - Interstellar Compendium
+_"A cold and icy planet, this is the largest of the Bin-bodies, having formerly had an ocean due to a collision, before freezing up. Small landmasses of the slightly active world move very slowly, as they are seen above the ice."_ - ICIO
 
 > Attributes of Binzwo:
-> * Radius: 713,486 meters (1.189 Kerbin Radius)
-> * Mass:  4.58E+22 Kilograms (0.866 Kerbin Masses)
-> * Surface Gravity: 6.002 m/s^2 (0.612 g)
+> * Radius: 6,421,374 meters (1.007 Earth Radius)
+> * Mass:  5.18E+24 Kilograms (0.867 Earth Masses)
+> * Surface Gravity: 8.384 m/s^2 (0.855 g)
 > * Rotation Period: Tidally Locked to Barycenter, Unknown
-> * Distance from Barycenter: 48,875,503.31 meters (48,875.503 Kilometers)
+> * Distance from Barycenter: 537,630,536.41 meters (1.399 Lunar Distance (For Now))
+
 > * Atmosphere height: 79,000 meters
 >   * Pressure: 281.6835 kPa (2.78 Atmospheres)
 > * Temperature (At Lowest Point): 207 Kelvin (-66.15 Celsius)
@@ -134,14 +139,15 @@ _"A cold and icy planet, this is the largest of the Bin-bodies, having formerly 
 # Sakagigo
 ![screenshot_2024-07-23--01-14-27](https://github.com/user-attachments/assets/061c4a24-0556-4a4a-a45d-aab6767a0959)
 
-_"A reddish gas giant that sits beyond the Binbino belt, the gaseous body provides equilibrium like Jool does for us. Although we cannot land on it obviously, we can definitely see its moons once we get there."_ - Interstellar Compendium
+_"A reddish gas giant that sits beyond the Binbino belt, the gaseous body provides equilibrium like Jupiter does for us. Although we cannot land on it obviously, we can definitely see its moons once we get there."_ - ICIO
 
 > Attributes of Sakagigo:
-> * Radius: 3,020,010 meters (5.033 Kerbin Radius) (0.503 Jool Radius)
-> * Mass:  7.86E+23 Kilograms (14.854 Kerbin Masses) (0.19 Jool Masses)
-> * Surface Gravity: 5.757 m/s^2 (0.587 g)
-> * Rotation Period: 13.39 Kerbin Days (80.31 Hours)
-> * Distance from Xopak: 7.440 Astronomical Units (66,272,727.272 Kilometers)
+> * Radius: 27,180,090 meters (4.262 Earth Radius) (0.38 Jovian Radius)
+> * Mass:  8.88E+25 Kilograms (14.872 Earth Masses) (0.047 Jovian Masses)
+> * Surface Gravity: 8.024 m/s^2 (0.818 g)
+> * Rotation Period: 10.04 Earth Days (240.944 Hours)
+> * Distance from Xopak: 6.926 Astronomical Units (728,999,999.992 Kilometers)
+
 > * Atmosphere height: 469,000 meters
 >   * Pressure (At "Sea Level"): 10,132.5 kPa (100 Atmospheres)
 > * Temperature (At "Sea Level"): 389 Kelvin (115.85 Celsius)
@@ -153,11 +159,12 @@ _"A reddish gas giant that sits beyond the Binbino belt, the gaseous body provid
 _"This gas giant is similar to Sakagigo, yet a little larger. The rings seen around this planet looks to be fairly new, as there is a remnant of a moon orbiting inside the rings. Otherwise, there isn't much difference."_ - Interstellar Compendium
 
 > Attributes of Hathigigo:
-> * Radius: 3,228,627 meters (5.381 Kerbin Radius) (0.538 Jool Radius)
-> * Mass:  1.27E+24 Kilograms (24.001 Kerbin Masses) (0.30 Jool Masses)
+> * Radius: 3,228,627 meters (5.381 Earth Radius) (0.538 Jupiter Radius)
+> * Mass:  1.27E+24 Kilograms (24.001 Earth Masses) (0.30 Jupiter Masses)
 > * Surface Gravity: 8.130 m/s^2 (0.829 g)
-> * Rotation Period: 0.722 Kerbin Days (4.33 Hours)
+> * Rotation Period: 0.722 Earth Days (4.33 Hours)
 > * Distance from Xopak: 14.594 Astronomical Units (130,000,000.000 Kilometers)
+
 > * Atmosphere height: 317,000 meters
 >   * Pressure (At "Sea Level"): 10,132.5 kPa (100 Atmospheres)
 > * Temperature (At "Sea Level"): 403 Kelvin (129.85 Celsius)
@@ -173,6 +180,7 @@ _"This blue ice giant is a huge mystery to even the best of our scientists. Spin
 > * Surface Gravity: 3.207 m/s^2 (0.327 g)
 > * Rotation Period: 0.221 Kerbin Days (1.328 Hours)
 > * Distance from Xopak: 29.289 Astronomical Units (260,909,090.909 Kilometers)
+
 > * Atmosphere height: 482,000 meters
 >   * Pressure (At "Sea Level"): 10,132.5 kPa (100 Atmospheres)
 > * Temperature (At "Sea Level"): 316 Kelvin (42.85 Celsius)
